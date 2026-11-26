@@ -112,6 +112,12 @@ config_tps25990
 # Enable MCP9600 IC alert to prevent hardware damage
 config_mcp9600
 
+# Set GPIOS4 for HDD LED
+gpioset gpiochip0 148=1
+
+# Set GPIOV2 (BEEP/ID LED) for testing
+gpioset gpiochip0 170=1
+
 set_bmc_ready
 
 exit 0
